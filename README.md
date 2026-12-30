@@ -1,8 +1,15 @@
 git pull origin main
+
 git switch -c fees
+
 git add fees.cpp
+
 git commit -m "Update fees calculation"
+
 git switch main
+
 git merge fees
+
 git push origin main
+
 git log -3 --oneline
